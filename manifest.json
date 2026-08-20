@@ -1,0 +1,25 @@
+{
+  "name": "University Hub",
+  "short_name": "Uni Hub",
+  "description": "Персональный университетский портал для материалов, расписания и дедлайнов.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F2ED",
+  "theme_color": "#2456D6",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "assets/university-hub-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/university-hub-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
